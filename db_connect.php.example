@@ -1,0 +1,19 @@
+<?php
+// Database Configuration Template
+// Copy this file, rename it to 'db_connect.php', and fill in your actual hosting credentials
+
+define('DB_HOST', 'localhost');
+define('DB_USER', 'YOUR_HOST_DATABASE_USER');
+define('DB_PASS', 'YOUR_HOST_DATABASE_PASSWORD');
+define('DB_NAME', 'YOUR_HOST_DATABASE_NAME');
+
+try {
+    $pdo = new PDO("mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=utf8mb4", DB_HOST_USER, DB_PASSWORD, [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ]);
+} catch (PDOException $e) {
+    die("Database communication error encountered.");
+}
+?>

@@ -1,0 +1,11 @@
+# Ignore local database configurations with real passwords
+config/db_connect.php
+db_connect.php
+
+# Ignore user uploaded files so your friends' test uploads don't clutter your repository
+uploads/*
+!uploads/.gitkeep
+
+# Ignore OS specific cache files
+Thumbs.db
+.DS_Store
